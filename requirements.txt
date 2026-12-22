@@ -20,6 +20,6 @@ python-slugify
 #python-slugify==8.0.4
 
 #Once you have this file in your project root, install all dependencies in one go:
-# pip install -r requirements.txt
+#pip install -r requirements.txt
 
 
