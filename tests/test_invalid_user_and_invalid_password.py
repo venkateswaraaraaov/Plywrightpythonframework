@@ -20,8 +20,7 @@ def test_invalid_user_and_password_in_opencart(page: Page):
     login_page.button()
     error_message=account_page.get_error_header()
     if error_message:
-        expect(error_message).to_contain_text(
-            "Your account has exceeded allowed number of login attempts. Please try again in 1 hour.")
+        expect(error_message).to_contain_text("Your account has exceeded allowed number of login attempts. Please try again in 1 hour.")
     else:
         expect(error_message).to_contain_text(" Warning: No match for E-Mail Address and/or Password.")
 
