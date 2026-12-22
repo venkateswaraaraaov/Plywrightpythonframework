@@ -1,6 +1,6 @@
 class Config:
     base_url = "http://localhost/opencart/upload/"
-    email = "email0000@gmail.com"
+    email = "email@gmail.com"
     password = "Test@1234"
 
 
