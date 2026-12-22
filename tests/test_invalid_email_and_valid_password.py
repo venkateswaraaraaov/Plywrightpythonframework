@@ -1,0 +1,22 @@
+from playwright.sync_api import Page, expect
+import pytest
+
+from pages.login_page import LoginPage
+from pages.account_page import AccountPage
+from config import Config
+
+def test_invalid_user_and_valid_password_opencart(page :Page):
+    config=Config()
+    page.goto(config.base_url)
+
+    login_page=LoginPage(page)
+    account_page=AccountPage(page)
+
+    account_page.get_account_link()
+    account_page.get_login_link()
+
+    login_page.set_email(config.email)
+    login_page.set_password(config.password)
+    login_page.button()
+    error=account_page.get_error_header()
+    expect(error).to_contain_text("Warning: No match for E-Mail Address and/or Password.")
