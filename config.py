@@ -1,7 +1,7 @@
 class Config:
     base_url = "http://localhost/opencart/upload/"
-    email = "email@gmail.com"
-    password = "Test@1234"
+    email = "automationtester@gmail.com"
+    password = "Test@12345"
 
 
     invalid_email = "pavanol123@abc.com"
@@ -9,3 +9,5 @@ class Config:
     product_name = "MacBook"
     product_quantity = "1"
     total_price = "$602.00"
+    emptyemail = " "
+    emptypassword = " "
