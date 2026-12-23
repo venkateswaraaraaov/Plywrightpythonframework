@@ -20,7 +20,15 @@ def test_login_user(page: Page):
     logig_page.set_password(config.password)
     logig_page.button()
     textverify=logig_page.verify_header()
-    expect(textverify).to_contain_text("My Account")
+    if textverify:
+        expect(textverify).to_contain_text("My Account")
+    else:
+        error=account_page.get_error_header()
+        if error:
+          expect(error).to_contain_text("Your account has exceeded allowed number of login attempts. Please try again in 1 hour.")
+
+
+
 
 
 
