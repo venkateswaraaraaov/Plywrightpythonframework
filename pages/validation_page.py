@@ -1,3 +1,5 @@
+from typing import cast
+
 from playwright.sync_api import Page
 
 
@@ -9,6 +11,10 @@ class ValidatePage:
         self.email = self.page.locator("(//*[@class='text-danger'])[3]")
         self.telephone = self.page.locator("(//*[@class='text-danger'])[4]")
         self.password = self.page.locator("(//*[@class='text-danger'])[5]")
+        self.continue_after_login = self.page.locator("a:has-text('Continue')")
+        self.subscribe =self.page.locator("a:has-text('Subscribe / unsubscribe to newsletter')")
+        self.default_radio=self.page.locator("input[value='0']")
+
 
 
     def valida_firstname(self):
@@ -25,6 +31,20 @@ class ValidatePage:
 
     def valida_password(self):
         return self.password
+
+    def valida_continue_after_login(self):
+        self.continue_after_login.click()
+
+    def validate_subscribe(self):
+        self.subscribe.click()
+
+    def validate_default_radio(self):
+        return self.default_radio
+
+
+
+
+
 
 
 
