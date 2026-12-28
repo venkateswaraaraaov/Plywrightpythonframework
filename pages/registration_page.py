@@ -12,6 +12,7 @@ class RegistrationPage:
         self.privacy_policy=self.page.locator("input[name='agree']")
         self.continue_button=self.page.locator('input[value="Continue"]')
         self.success_message=self.page.locator('h1:has-text("Your Account Has Been Created!")')
+        self.newsletter=self.page.locator("(//input[@type='radio'])[2]")
 
     def set_firstname(self, firstname):
         try:
@@ -63,4 +64,9 @@ class RegistrationPage:
 
     def get_success_message(self):
         return self.success_message
+
+    def get_newsletter(self):
+        self.newsletter.check()
+
+
 

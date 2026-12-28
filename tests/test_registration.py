@@ -43,9 +43,6 @@ def test_registration_user_in_opencart(page:Page):
     confirm_message=registration_page.get_success_message()
     expect(confirm_message).to_contain_text("Your Account Has Been Created!")
     print("Ok, browser Closed successfully")
-    print("entering the email and password details :", email, password, telephone, firstname, lastname)
-
-
 
 
 
