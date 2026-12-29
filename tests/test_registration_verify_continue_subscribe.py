@@ -48,7 +48,7 @@ def test_registration_verify_continue_subscribe_validation(page: Page):
     page.close()
     print("Ok, browser Closed successfully")
 
-    
+
 
 
 

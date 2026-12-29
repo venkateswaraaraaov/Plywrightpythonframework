@@ -5,7 +5,7 @@ class AccountPage:
         self.page = page
         self.account_link = self.page.locator("a[class=dropdown-toggle] :has-text('My Account')")
         self.register_dropdown = self.page.locator("a:has-text('Register')")
-        self.login_dropdown = self.page.locator("a:has-text('Login')")
+        self.login_dropdown = self.page.locator('a:has-text("Login")')
         self.error_header = self.page.locator(".alert.alert-danger.alert-dismissible")
 
 

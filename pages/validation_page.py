@@ -14,6 +14,7 @@ class ValidatePage:
         self.continue_after_login = self.page.locator("a:has-text('Continue')")
         self.subscribe =self.page.locator("a:has-text('Subscribe / unsubscribe to newsletter')")
         self.default_radio=self.page.locator("input[value='0']")
+        self.register_inside=self.page.locator("div[class='list-group'] a:nth-child(2)")
 
 
 
@@ -40,6 +41,9 @@ class ValidatePage:
 
     def validate_default_radio(self):
         return self.default_radio
+
+    def validate_register_inside(self):
+        self.register_inside.click()
 
 
 
