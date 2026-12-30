@@ -7,6 +7,7 @@ class AccountPage:
         self.register_dropdown = self.page.locator("a:has-text('Register')")
         self.login_dropdown = self.page.locator('a:has-text("Login")')
         self.error_header = self.page.locator(".alert.alert-danger.alert-dismissible")
+        self.account_text_verify=self.page.locator(".dropdown-menu.dropdown-menu-right a")
 
 
     def get_account_link(self):
@@ -30,6 +31,9 @@ class AccountPage:
 
     def get_error_header(self):
         return self.error_header
+
+    def get_account_text_verify(self):
+        return self.account_text_verify
 
 
 
